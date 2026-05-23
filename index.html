@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Nandani!</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="hearts-container"></div>
+    
+    <img src="assets/balloons.png" alt="Balloons" class="balloon balloon-left" />
+    <img src="assets/balloons.png" alt="Balloons" class="balloon balloon-right" />
+
+    <!-- Landing View -->
+    <div id="landing-view" class="view active">
+        <div class="glass-container landing-content">
+            <div class="left-col">
+                <div class="photo-frame">
+                    <img src="assets/nandani.png" alt="Nandani" />
+                </div>
+            </div>
+            <div class="right-col">
+                <h1 class="birthday-text">Happy Birthday<br/>Nandani!</h1>
+                <img src="assets/cake.png" alt="Birthday Cake" class="cake-img" />
+                <button id="thank-you-btn" class="primary-btn">Thank You!</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Surprise View -->
+    <div id="surprise-view" class="view">
+        <div class="glass-container surprise-content">
+            <button id="surprise-btn" class="primary-btn pulse">A surprise for you 🎁</button>
+            
+            <div class="book-container hidden" id="book-container">
+                <div class="book">
+                    <div class="page back-cover"></div>
+                    <div class="page text-page">
+                        <div class="message-content">
+                            <p>Happy Birthday to the most amazing sister! 🎉🎂</p>
+                            <p>Today is all about celebrating the wonderful person you are and how much happiness, love, and positivity you bring into the lives of everyone around you.</p>
+                            <p>Thank you for always being a source of support, laughter, and strength. I am truly grateful for all the memories we have shared and the countless moments that have made our bond so special.</p>
+                            <p>On your special day, I wish you endless happiness, good health, success in everything you do, and all the love your heart can hold.</p>
+                            <p>May this year bring you exciting opportunities, beautiful memories, and every blessing you deserve. Keep smiling, keep shining, and never stop being the incredible person you are.</p>
+                            <p class="signature">Happy Birthday, sis! ❤️🎈🎁✨</p>
+                        </div>
+                    </div>
+                    <div class="page front-cover">
+                        <h2>Open Me</h2>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
